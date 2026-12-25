@@ -1,6 +1,6 @@
 # muse-work-skills
 
-[English](./README.md) | **繁體中文 (台灣)**
+[English](./README.md) | **繁體中文 (台灣)** | [日本語](./README.ja.md)
 
 > 去角色化的 Meta Muse 工作流技能包：拆成 **Work Pack** 與 **Learn Pack**，需要哪個裝哪個。
 
@@ -20,12 +20,12 @@
 
 ---
 
-## 安全安裝流程（固定版本 `v0.1.1`）
+## 安全安裝流程（固定版本 `v0.1.2`）
 
 本專案**沒有任何自動執行腳本**（詳見 [`install-manifest.json`](./install-manifest.json)）。
 
 ```bash
-git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/muse-work-skills.git
+git clone --branch v0.1.2 --depth 1 https://github.com/4yuying/muse-work-skills.git
 ```
 先檢視 `install-manifest.json` 並備份同名資料夾，再把真正需要的 **1–2 個 Skill** 複製到 `~/workspace/custom-skills/`。
 
