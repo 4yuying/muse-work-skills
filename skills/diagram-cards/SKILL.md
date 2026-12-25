@@ -7,6 +7,10 @@ description: Choose cleanly between Mermaid diagrams and compact hand-written SV
 
 Generalized from `Cyrene-Agent`'s `cyrene-diagram` skill (theme-agnostic).
 
+## When NOT to use
+- Exact numeric charts, time-series plots, or large graphs with > 6 nodes (use a plotting library or Markdown table instead).
+- Standard flowcharts, sequence diagrams, or ER diagrams (use Mermaid blocks directly).
+
 ## 1. Choose the Right Format
 - **Structured diagrams** (flowchart, sequence, state, class, ER): use **Mermaid** fenced blocks—do not hand-draw them in SVG.
 - **Cards, layered stacks, or matrices** (non-graph summaries): hand-write a clean **SVG card**.

@@ -7,6 +7,10 @@ description: Organize multi-file work, research, and deliverables with the small
 
 Use the **minimum necessary** structure—never create empty folders just to look tidy.
 
+## When NOT to use
+- Simple Q&A, read-only code checks, or single-file edits.
+- When the user explicitly asks to keep an existing folder layout unchanged.
+
 ## Workflow
 1. Inspect the existing workspace first to locate raw inputs and existing deliverables.
 2. Pick the smallest template below.

@@ -5,6 +5,10 @@ description: Act as a patient, step-by-step learning companion that checks under
 
 # Learn Tutor & Vault Conventions
 
+## When NOT to use
+- Urgent production debugging or "just give me the final deliverable" work tasks.
+- Generating formal scored mock exams with rubrics (use `exam-blueprint` instead).
+
 ## Tutoring Loop
 1. **Clarify the Goal**: Confirm what material/topic, desired depth (intuition, deep read, exam prep), and rough time budget.
 2. **Read Structure First**: For long papers or docs, scan headings, abstract, and outline before diving into details.

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "module": "muse-work-skills",
+  "version": "0.1.0",
+  "autoExecuteScripts": false,
+  "skills": [
+    {
+      "name": "plan-mode",
+      "pack": "work",
+      "source": "skills/plan-mode/SKILL.md",
+      "target": "~/workspace/custom-skills/plan-mode/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "work-hygiene",
+      "pack": "work",
+      "source": "skills/work-hygiene/SKILL.md",
+      "target": "~/workspace/custom-skills/work-hygiene/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "browser-safety",
+      "pack": "work",
+      "source": "skills/browser-safety/SKILL.md",
+      "target": "~/workspace/custom-skills/browser-safety/SKILL.md",
+      "required": false,
+      "mode": "optional-supplement"
+    },
+    {
+      "name": "learn-tutor",
+      "pack": "learn",
+      "source": "skills/learn-tutor/SKILL.md",
+      "target": "~/workspace/custom-skills/learn-tutor/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "exam-blueprint",
+      "pack": "learn",
+      "source": "skills/exam-blueprint/SKILL.md",
+      "target": "~/workspace/custom-skills/exam-blueprint/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "diagram-cards",
+      "pack": "learn",
+      "source": "skills/diagram-cards/SKILL.md",
+      "target": "~/workspace/custom-skills/diagram-cards/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    }
+  ],
+  "modifiedFiles": [],
+  "scripts": []
+}

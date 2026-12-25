@@ -8,7 +8,11 @@ description: Build balanced mock exams and structured review quizzes using a Kno
 Generalized from `Cyrene-Agent`'s `cyrene-exam-paper` skill.
 
 ## When to Use
-- Formal mock exams, chapter assessments, or end-of-unit mastery checks (keep casual 2–3 question drills lightweight inside normal tutoring).
+- Formal mock exams, chapter assessments, or end-of-unit mastery checks.
+
+## When NOT to use
+- Quick 2–3 question casual recall checks during tutoring (keep those lightweight inside `learn-tutor`).
+- General project planning or non-study tasks.
 
 ## Step 1: Build the Blueprint Before Writing Questions
 Never jump straight into writing questions from a template. First derive a compact blueprint from the user's actual notes/materials:

@@ -7,6 +7,10 @@ description: Run a disciplined planning workflow before making multi-file or hig
 
 The goal is not to write a plan fast—it is to give the user a plan they can approve with confidence because facts, trade-offs, boundaries, and verification are clear.
 
+## When NOT to use
+- Trivial single-line edits, quick factual Q&A, or casual conversation.
+- When the user already approved an exact plan and explicitly asked to execute immediately.
+
 ## Core Flow
 **Understand → Ground Facts → Discuss → Find Gaps → Converge → Write Plan**
 

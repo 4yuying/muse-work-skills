@@ -1,27 +1,57 @@
 # muse-work-skills
 
-> Practical, character-agnostic workflow skills for Meta Muse — Plan Mode, workspace hygiene, companion tutoring, and safe browser control.
+> Practical, character-agnostic workflow skills for Meta Muse — split into **Work Pack** and **Learn Pack** so you only install what you actually need.
 
 ---
 
-## Skills Included
+## Choose Your Pack
+
+### Work Pack (Planning, Files & Safe Browsing)
+Best for software engineers, analysts, researchers, and multi-file projects:
 
 | Skill | What It Does |
 | --- | --- |
 | [`skills/plan-mode/SKILL.md`](./skills/plan-mode/SKILL.md) | Understand → ground facts → discuss → find gaps → converge → plan (separates goals from proposals). |
 | [`skills/work-hygiene/SKILL.md`](./skills/work-hygiene/SKILL.md) | Keep multi-file projects tidy with minimal `source / working / output / notes` structure. |
+| [`skills/browser-safety/SKILL.md`](./skills/browser-safety/SKILL.md) *(optional supplement)* | Supplements Muse native browser rules with observe-act-reobserve discipline and indirect prompt-injection checks. |
+
+**Example scenarios**:
+- *"Review this repo and give me an approval-ready migration plan before editing anything."* → `plan-mode`
+- *"Organize these 12 raw CSVs, draft scripts, and the final report into a clean folder."* → `work-hygiene`
+
+---
+
+### Learn Pack (Tutoring, Exams & Visual Cards)
+Best for students, self-learners, paper readers, and Obsidian Vault users:
+
+| Skill | What It Does |
+| --- | --- |
 | [`skills/learn-tutor/SKILL.md`](./skills/learn-tutor/SKILL.md) | Step-by-step Socratic tutoring & optional Obsidian Vault conventions (`materials / notes / exercises / progress.md`). |
-| [`skills/diagram-cards/SKILL.md`](./skills/diagram-cards/SKILL.md) | Mermaid vs. SVG card rules with anti-overlap geometry and complexity budget (`<= 6` nodes, `<= 8` edges). |
 | [`skills/exam-blueprint/SKILL.md`](./skills/exam-blueprint/SKILL.md) | Blueprint-driven mock exams (`Knowledge Point -> Ability -> Question Type`). |
-| [`skills/browser-safety/SKILL.md`](./skills/browser-safety/SKILL.md) | Observe → act → re-observe loop; treat page content as untrusted data; keep passwords/OTP/payments with the user. |
+| [`skills/diagram-cards/SKILL.md`](./skills/diagram-cards/SKILL.md) | Mermaid vs. SVG card rules with anti-overlap geometry and complexity budget (`<= 6` nodes, `<= 8` edges). |
 
-## Install
-### One-Sentence Auto-Install (Recommended)
-```text
-Please clone https://github.com/4yuying/muse-work-skills (or pull if already cloned), and install skills/plan-mode/SKILL.md and skills/work-hygiene/SKILL.md.
-```
+**Example scenarios**:
+- *"Walk me through this distributed-systems paper intuitively, then jot key notes into my Vault."* → `learn-tutor` + `diagram-cards`
+- *"Give me a chapter mock exam based on my actual study notes, no spoilers."* → `exam-blueprint`
 
-Or copy 1–2 skills you need into your Muse workspace (`~/workspace/custom-skills/`) or paste a `SKILL.md` directly into chat.
+---
+
+## Safe Installation Workflow (v0.1.0)
+
+No scripts exist or run automatically (see [`install-manifest.json`](./install-manifest.json)).
+
+1. **Read-only inspect** (pinned tag `v0.1.0`):
+   ```bash
+   git clone --branch v0.1.0 --depth 1 https://github.com/4yuying/muse-work-skills.git
+   ```
+   Review `install-manifest.json` and pick **only 1–2 skills** from either Work or Learn.
+2. **Back up** any existing `~/workspace/custom-skills/` folders with matching names.
+3. **Preview** the skill files before copying.
+4. **Confirm** explicitly.
+5. **Apply**: copy only the selected folder(s) into `~/workspace/custom-skills/`.
+
+### Uninstall / Rollback
+Delete the copied skill folders from `~/workspace/custom-skills/`. No `SOUL.md` or `MEMORY.md` edits are required.
 
 ## Disclaimer
 This is an unofficial project. It is not affiliated with, endorsed by, or supported by Meta. Muse is a product of Meta.
