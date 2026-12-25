@@ -1,5 +1,7 @@
 # muse-work-skills
 
+**English** | [繁體中文 (台灣)](./README.zh-TW.md)
+
 > Practical, character-agnostic workflow skills for Meta Muse — split into **Work Pack** and **Learn Pack** so you only install what you actually need.
 
 ---
@@ -36,13 +38,13 @@ Best for students, self-learners, paper readers, and Obsidian Vault users:
 
 ---
 
-## Safe Installation Workflow (v0.1.0)
+## Safe Installation Workflow (v0.1.1)
 
 No scripts exist or run automatically (see [`install-manifest.json`](./install-manifest.json)).
 
-1. **Read-only inspect** (pinned tag `v0.1.0`):
+1. **Read-only inspect** (pinned tag `v0.1.1`):
    ```bash
-   git clone --branch v0.1.0 --depth 1 https://github.com/4yuying/muse-work-skills.git
+   git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/muse-work-skills.git
    ```
    Review `install-manifest.json` and pick **only 1–2 skills** from either Work or Learn.
 2. **Back up** any existing `~/workspace/custom-skills/` folders with matching names.
