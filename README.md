@@ -1,8 +1,6 @@
 # muse-work-skills
 
 > Practical, character-agnostic workflow skills for Meta Muse — Plan Mode, workspace hygiene, companion tutoring, and safe browser control.
->
-> 從 `Cyrene-Agent` 抽離去角色化的 4 個高實戰力工作流 Skill：計畫模式、目錄整潔規範、陪伴式學習導師（相容 Obsidian）、以及瀏覽器操作安全守則。
 
 ---
 
